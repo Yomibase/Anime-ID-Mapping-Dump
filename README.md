@@ -5,14 +5,14 @@ Weekly dumps of the anime ID mapping database as PostgreSQL, SQLite and DuckDB f
 <!-- STATS:START -->
 | | |
 |---|---|
-| Data as of | 2026-12-26 (latest release) |
+| Data as of | 2027-01-02 (latest release) |
 | Main table | `mapping` |
-| Rows in main table | 17,153 |
-| ID range | 1 to 20576 |
-| Tables dumped | 12 |
-| Database size | 753.2 MB |
-| Latest release | [weekly-2026-12-26](https://github.com/Yomibase/Anime-ID-Mapping-Dump/releases/tag/weekly-2026-12-26) |
-| Next dump | 2027-01-02 00:00 UTC |
+| Rows in main table | 17,222 |
+| ID range | 1 to 20649 |
+| Tables dumped | 11 |
+| Database size | 797.3 MB |
+| Latest release | [weekly-2027-01-02](https://github.com/Yomibase/Anime-ID-Mapping-Dump/releases/tag/weekly-2027-01-02) |
+| Next dump | 2027-01-09 00:00 UTC |
 <!-- STATS:END -->
 
 Using the dumps: [SETUP.md](SETUP.md) covers picking a file and loading it into PostgreSQL, SQLite or DuckDB.
